@@ -1,0 +1,6 @@
+{"id": "math-1", "prompt": "What is 17 + 25?", "reference": "42"}
+{"id": "math-2", "prompt": "Compute 8 * 6.", "reference": "48"}
+{"id": "math-3", "prompt": "What is 100 - 37?", "reference": "63"}
+{"id": "math-4", "prompt": "What is 10 / 4?", "reference": "2.5"}
+{"id": "math-5", "prompt": "What is 7 * 9 + 3?", "reference": "66"}
+{"id": "math-6", "prompt": "What is 144 / 12?", "reference": "12"}

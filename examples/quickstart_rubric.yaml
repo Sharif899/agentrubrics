@@ -1,0 +1,19 @@
+name: quickstart-math
+version: "1.0"
+description: Small arithmetic rubric for the quickstart.
+pass_threshold: 0.6
+criteria:
+  - id: correctness
+    name: Correctness
+    description: The final numeric answer equals the reference value.
+    weight: 1.0
+    scale_max: 4
+    scorer: numeric
+  - id: format
+    name: Answer format
+    description: The answer is a single number with no extra text.
+    weight: 0.5
+    scale_max: 4
+    scorer: regex
+    scorer_options:
+      pattern: ^-?\d+(\.\d+)?$
